@@ -18,7 +18,7 @@ In summary, the three input cases describe the main data categories, i.e., the f
 
 ##### Choice of lags-size
 
-We consider time-varying lag variables: prediction at the first 30 min horizon uses a large range of time lags, chosen based on the ACT function (e.g., 24 for a patient). The next 30 min prediction considers a lower range of time lags (e.g., 12), which will decrease as the next 30 min predictions will be computed (e.g., 6 lags, and 3 lags).
+We consider time-varying lagged variables: prediction at the first 30 min horizon uses a large range of time lags, chosen based on the ACT function (e.g., 24 for a patient). The next 30 min prediction considers a lower range of time lags (e.g., 12), which will decrease as the next 30 min predictions will be computed (e.g., 6 lags, and 3 lags).
 
 ##### Evaluation criteria
 
